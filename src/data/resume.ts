@@ -76,9 +76,11 @@ export const experience: Experience[] = [
       "Personally built the Google Workspace MCP server and build and maintain multiple MCP servers — owning design, OAuth flow validation, and release readiness to expose internal systems to AI agents.",
       "Leverage AI tooling — Claude, Vercel, Gemini, and GPT — to design, build, and ship systems quickly and at scale, accelerating automation and integration delivery across the org.",
       "Drove Slack Webhook Proxy deprecation using Datadog telemetry to find legacy consumers and coordinate migration to native API integrations and custom apps.",
+      "Led technical due diligence across multiple M&A transactions — assessing target companies' tech stacks, hardware/equipment inventories, and SaaS tooling to surface integration risk, licensing conflicts, and security gaps ahead of close.",
+      "Partnered with corporate development, security, and IT leadership to plan large-scale onboarding and assumption of acquired systems, devices, and software licenses — sizing risk and building integration roadmaps for post-close absorption into the Coinbase environment.",
       "Recognized by ESTO leadership for leading simultaneous incident responses and delivering platform solutions for partner teams under tight timelines.",
     ],
-    stack: ["Okta", "Slack Platform", "Google Workspace", "Go", "Workday", "Datadog", "Jira", "Python", "OAuth/SCIM"],
+    stack: ["Okta", "Slack Platform", "Google Workspace", "Go", "Workday", "Datadog", "Jira", "Python", "OAuth/SCIM", "M&A Due Diligence"],
   },
   {
     company: "Okta",
