@@ -25,6 +25,23 @@ export interface WorkProject {
 
 export const work: WorkProject[] = [
   {
+    slug: "basement-felt",
+    name: "Basement Felt",
+    tagline: "Home-game poker stats, as a service",
+    description:
+      "A multi-tenant SaaS that gives any home poker game its own stats site — leaderboards, player profiles, game history and switchable themes on its own subdomain or custom domain. Clubs sign up and self-serve through a setup wizard, invite co-admins, and import past games from CSV, with Stripe subscriptions and free trials handling billing. Grew out of Poker on the Bluff.",
+    stack: [
+      "Cloudflare Pages & Workers",
+      "Firebase Auth",
+      "Firestore",
+      "Stripe",
+      "JavaScript",
+    ],
+    status: "live",
+    url: "https://basementfelt.com",
+    images: ["/images/work/basement-felt.jpg"],
+  },
+  {
     slug: "poker-on-the-bluff",
     name: "Poker on the Bluff",
     tagline: "Home-game stats, done properly",
